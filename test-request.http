@@ -1,0 +1,9 @@
+### Create internship application
+POST http://localhost:8082/api/applications
+Content-Type: application/json
+
+{
+  "studentId": "S1001",
+  "internshipId": "I3001",
+  "motivationLetter": "I want to apply for this internship."
+}
